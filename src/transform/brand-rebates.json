@@ -1,0 +1,97 @@
+{
+ "brand_rebates": {   
+      "input" :
+      [
+      "first_day_of_previous_month",
+      "last_day_of_previous_month",
+      "partner_name"
+      ],
+      "partners": {
+            "OUI": {
+                  "partner_name": "oui",
+                  "output" :
+                        {
+                        "rename_columns" : {
+                              "prescription_reference_number" : "rx_service_ref_nbr",
+                              "claim_date_of_service" : "date_service",
+                              "ingredient_cost_paid_resp" : "ingredient_paid",
+                              "dispensing_fee_paid_resp" : "dispensing_fee",
+                              "product_id" : "product_service_id",
+                              "product_id_type" : "product_service_id_qual",
+                              "drug_name" : "product_service_name",
+                              "name_type_code" : "brand_class",
+                              "days_supply" : "days_supply",
+                              "quantity_dispensed" : "quantity_disp",
+                              "fill_number" : "fill_nbr",
+                              "npi" : "service_provider_id",
+                              "state" : "service_provider_state",
+                              "prescriber_id" : "prescriber_id",
+                              "prescriber_id_type" : "prescriber_qualifier",
+                              "authorization_number" : "transaction_id",
+                              "fill_auth_number": "transaction_id_cross_reference",
+                              "valid_from" : "transaction_date",
+                              "group_id" : "program_name"
+                        },
+                        "columns_to_add" : {
+                              "formulary_status" : "N",
+                              "service_provider_id_qual" : "NPI",
+                              "record_status_code" : "1",
+                              "client_code" : "HIPPO",
+                              "processor" : "HIPPO"
+                        },
+                        "columns" :
+                              [
+                                    "hierarchylevel1",
+                                    "rx_service_ref_nbr",
+                                    "date_service",
+                                    "cardholder_id",
+                                    "cardholder_id_hashed",
+                                    "total_paid_response",
+                                    "pricingsource",
+                                    "macidentifier",
+                                    "totalawp",
+                                    "unitofmeasure",
+                                    "clientsalestax",
+                                    "plancopay",
+                                    "totalpatientpayamount",
+                                    "ingredient_paid",
+                                    "dispensing_fee",
+                                    "product_service_id",
+                                    "product_service_id_qual",
+                                    "product_service_name",
+                                    "brand_class",
+                                    "days_supply",
+                                    "quantity_disp",
+                                    "fill_nbr",
+                                    "formulary_status",
+                                    "service_provider_id",
+                                    "service_provider_id_qual",
+                                    "service_provider_state",
+                                    "prescriber_id",
+                                    "prescriber_qualifier",
+                                    "record_status_code",
+                                    "transaction_id",
+                                    "transaction_id_cross_reference",
+                                    "transaction_date",
+                                    "program_name",
+                                    "client_code",
+                                    "processor",
+                                    "claimtype",
+                                    "correlation_id",
+                                    "fill_correlation_id"
+                              ],
+                        "columns_to_drop" : [
+                              "cardholder_id_hashed",
+                              "correlation_id",
+                              "fill_correlation_id",
+                              "total_paid_response"
+                              ],
+                        "file_name": "GTWY_HIPPO_",
+                        "file_type" : ".txt",
+                        "hash_type" : "correlation",
+                        "delimiter": "|"
+                        }
+                  }
+            }
+      }
+}

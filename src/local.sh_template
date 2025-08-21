@@ -1,0 +1,25 @@
+export S3_BUCKET=etl-partner-buzzrx-${HSDK_ENV_ID}
+export PRICE_BUCKET=etl-price-bin-${HSDK_ENV_ID}
+export PBM_OVERRIDES_PREFIX=exports/overrides/pbm
+export PARTNER_OVERRIDES_PREFIX=exports/overrides/pricing_clients
+export FORMULA_COSTS_EXPORT_PREFIX=019901/exports/formula_costs/$(date +%Y.%m.%d)/
+export REDSHIFT_SCHEMA=partner_buzzrx
+export S3_EXPORTER_ENABLED=true
+
+export RECONCILIATION_BUCKET=etl-reconciliation-files-${HSDK_ENV_ID}
+export LOOKUPS_POPULAR_QUANTITIES_PREFIX=exports/drugs_common_quantity/$(date +%Y.%m.%d)/
+
+export EXECUTION_DATE=$(date +%Y.%m.%d)
+export BRAND_ROUTING_CONFIG_PREFIX=exports/brand_routing_config/$(date +%Y.%m.%d)/
+export PARTNERS_BUCKET=etl-partners-files-${HSDK_ENV_ID}
+export CLIENTS_PREFIX=exports/clients/$(date +%Y.%m.%d)
+export HSDK_ENV=${HSDK_ENV_ID}
+
+export MEDICATIONS_BUCKET=etl-medications-${HSDK_ENV_ID}
+export MEDICATIONS_PREFIX=v1/drugs/export/$(date +%Y.%m.%d)
+
+export PHARMACIES_BUCKET=etl-pharmacy-${HSDK_ENV_ID}
+export PHARMACIES_PREFIX=v1/$(date +%Y.%m.%d)
+
+export GOODRX_BUCKET=etl-partner-goodrx-files-${HSDK_ENV_ID}
+export REBATES_PREFIX=exports/rebates/oui/test/

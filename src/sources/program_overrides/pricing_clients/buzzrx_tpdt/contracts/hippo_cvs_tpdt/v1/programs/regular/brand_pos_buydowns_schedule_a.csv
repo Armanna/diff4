@@ -1,0 +1,128 @@
+ndc,quantity,spread_min,spread_max,spread_step,comment
+80491785003,,55,65,1,2025-07-21 Quviviq scan to optimize for Profit
+80491782503,,55,65,1,2025-07-21 Quviviq scan to optimize for Profit
+00013104201,,40,50,2,2025-07-21 Estring find reversal rate sweet spot (60% at 40% profit)
+00046087221,,30,40,2,2025-07-21 Premarin optimize for Profit
+00046110081,,30,40,2,2025-07-21 Premarin optimize for Profit
+00046110091,,30,40,2,2025-07-21 Premarin optimize for Profit
+00046110181,,30,40,2,2025-07-21 Premarin optimize for Profit
+00046110281,,30,40,2,2025-07-21 Premarin optimize for Profit
+00046110291,,30,40,2,2025-07-21 Premarin optimize for Profit
+00046110381,,30,40,2,2025-07-21 Premarin optimize for Profit
+00046110481,,30,40,2,2025-07-21 Premarin optimize for Profit
+00046110491,,30,40,2,2025-07-21 Premarin optimize for Profit
+00046110511,,35,60,1,2025-07-21 Prempro optmize for reversal rate
+00046110611,,35,60,1,2025-07-21 Prempro optmize for reversal rate
+00046110711,,35,60,1,2025-07-21 Prempro optmize for reversal rate
+00046110811,,35,60,1,2025-07-21 Prempro optmize for reversal rate
+60842002101,,20,80,6,2025-07-21 Auvi-Q scan for RR
+60842002201,,20,80,6,2025-07-21 Auvi-Q scan for RR
+60842002301,,20,80,6,2025-07-21 Auvi-Q scan for RR
+60842002102,,20,80,6,2025-07-21 Auvi-Q scan for RR
+60842002202,,20,80,6,2025-07-21 Auvi-Q scan for RR
+60842002302,,20,80,6,2025-07-21 Auvi-Q scan for RR
+71776003505,,20,80,12,2025-06-23 TobraDex ST scan for RR
+82667001105,,20,80,12,2025-06-23 TobraDex ST scan for RR
+82580002002,,25,,,2025-07-21 Neffy optimitze for RR (90% at 15-25%)
+82667090002,,25,30,1,2025-08-24 Vevye optimize for reversal rate
+16110024530,,20,60,4,2025-04-03 Seysara manual optimize for profitability
+16110024630,,20,60,4,2025-04-03 Seysara manual optimize for profitability
+16110024730,,20,60,4,2025-06-23 Seysara manual optimize for profitability
+50261010408,,25,30,1,2025-07-28 Imvexxy Optimize for Profit
+50261010418,,25,30,1,2025-07-28 Imvexxy Optimize for Profit
+50261011008,,25,30,1,2025-07-28 Imvexxy Optimize for Profit
+50261011018,,25,30,1,2025-07-28 Imvexxy Optimize for Profit
+68308074708,,25,30,1,2025-07-28 Imvexxy Optimize for Profit
+68308074718,,25,30,1,2025-07-28 Imvexxy Optimize for Profit
+68308074808,,25,30,1,2025-07-28 Imvexxy Optimize for Profit
+68308074818,,25,30,1,2025-07-28 Imvexxy Optimize for Profit
+50261021130,,20,25,1,2025-06-23 Bijuva manual optimize for reversal rate
+50261021130,90,25,30,1,2025-06-23 Bijuva manual optimize for reversal rate
+68308075030,,20,25,1,2025-06-23 Bijuva manual optimize for reversal rate
+68308075130,,20,25,1,2025-06-23 Bijuva manual optimize for reversal rate
+52937000120,,40,,,2025-08-11 Vascepa manual optimize for profit (84% at 40%)
+52937000340,,40,,,2025-08-11 Vascepa manual optimize for profit (84% at 40%)
+59467070027,,30,50,1,2025-07-21 Ryaltris Optimize for RR (33% at 45%)
+60631004030,,60,,1,2025-08-11 Edarbi Optimize for profit
+60631008030,,60,,1,2025-08-11 Edarbi Optimize for profit
+00574206727,,30,50,2,2025-08-11 Evamist optimize for profitability (62% RR at 50%)
+52652800101,,25,35,2,2025-08-11 Zonisade scan for reversal rate
+53451010101,,30,90,6,2025-08-04 Horizant scan for Reversal rate
+53451010301,,30,90,6,2025-08-04 Horizant scan for Reversal rate
+65628027203,,70,75,1,2025-06-23 Konvomep optimize for profitability
+65628027205,,75,,,2025-07-21 Konvomep optimize for profitability
+65628027210,,75,,,2025-07-21 Konvomep optimize for profitability
+72426081803,,30,50,1,2025-07-21 Nexlizet scan for conversion rate
+73502058610,,20,25,1,2025-08-04 Soaanz manual optimize for reversal rate
+73502068713,,20,25,1,2025-08-04 Soaanz manual optimize for reversal rate
+73502078607,,20,25,1,2025-08-04 Soaanz manual optimize for reversal rate
+00008112312,,80,90,1,2025-08-04 Duavee optimize for profitability
+00078074303,,20,50,6,Ilevro
+82667040003,,20,50,6,Ilevro
+00597014030,,45,75,3,2025-07-28 Tradjenta scan for better reversal rate
+00597014061,,45,75,3,2025-07-28 Tradjenta scan for better reversal rate
+00597014090,,45,75,3,2025-07-28 Tradjenta scan for better reversal rate
+08627001601,,10,25,1,Dexcom G6 Transmitter
+08627005303,,25,75,2,Dexcom G6 Sensor
+08627007801,,30,35,1,Dexcom G7 Receiver
+08627007701,,5,15,1,Dexcom G7 Sensor
+08627007701,1,10,25,1,Dexcom G7 Sensor
+08627007701,2,10,15,1,Dexcom G7 Sensor
+08627007701,3,25,75,2,Dexcom G7 Sensor
+08627007701,9,25,75,2,Dexcom G7 Sensor
+24208035805,,20,25,1,2025-07-21 Zylet manual optimize for profitability
+24208035810,,20,25,1,2025-07-21 Zylet manual optimize for profitability
+24208044335,,20,50,3,2025-07-21 Lotemax scan for RR
+24208050307,,20,50,3,2025-07-21 Lotemax scan for RR
+24208050707,,20,50,2,2025-06-23 Lotemax SM scan to optimize for Reversal rate
+60631041230,,45,95,4,2025-07-28 Edarbyclor scan for reversal rate
+60631042530,,45,95,4,2025-07-28 Edarbyclor scan for reversal rate
+60793011501,,20,25,1,2025-07-28 Cytomel optimize profit
+60793011501,180,35,50,1,2025-07-28 Cytomel scan for larger quantities
+60793011601,,20,25,1,2025-07-28 Cytomel optimize profit
+60793011701,,20,25,1,2025-07-28 Cytomel optimize profit
+62541020130,,30,45,1,Qsymia
+62541020230,,30,45,1,Qsymia
+62541020330,,30,45,1,Qsymia
+62541020430,,30,45,1,Qsymia
+62541020130,30,10,20,1,Qsymia
+62541020330,30,25,35,1,2025-07-28 Qsymia adjust scan based on min price
+62541020430,30,25,35,1,2025-07-28 Qsymia adjust scan based on min price
+62541020230,30,25,35,1,2025-07-28 Qsymia adjust scan based on min price
+62541020130,90,25,30,1,Qsymia
+62541020230,90,25,30,1,Qsymia
+62541020330,90,25,30,1,Qsymia
+62541020430,90,25,30,1,Qsymia
+62856040530,,20,,,2025-07-21 DayVigo manual optimize for profitability
+62856041030,,20,,,2025-07-21 DayVigo manual optimize for profitability
+71776010005,,30,70,4,Flarex scan for conversion rates
+72426011803,,25,40,1,2025-07-21 Nexletol optimize CR
+78206012501,,75,85,2,2025-07-21 Dulera manual optimize for profitability (90% reversal rate at every bucket)
+78206012601,,75,85,2,2025-07-21 Dulera manual optimize for profitability (90% reversal rate at every bucket)
+78206012701,,75,85,2,2025-07-21 Dulera manual optimize for profitability (90% reversal rate at every bucket)
+73059000160,,20,50,2,2025-08-11 Accrufer scan reversal rate
+55494012060,,20,30,1,Bonjesta 2025-08-11 scan for reversal rate
+00088221905,,30,40,1,Lantus SoloStar
+00088221905,15,50,65,1,Lantus SoloStar
+00088221905,30,20,30,1,Lantus SoloStar
+00088221905,45,30,40,1,Lantus SoloStar
+00088222033,,50,,,Lantus
+00088222033,10,40,60,1,Lantus
+00088222033,20,50,70,1,Lantus
+00088222033,30,30,50,1,Lantus
+00088222033,40,30,50,1,Lantus
+55494058030,,30,60,6,Osphena scan for reversal rate
+00430042014,28,10,90,2,2025-08-08 Lo Loestrin Fe target quantity
+00430042014,,10,20,1,2025-08-08 Lo Loestrin Fe target quantity
+24208060203,,20,25,1,2025-07-28 Prolensa optimize for profitability
+51267089099,,25,85,2,2025-07-28 Contrave scan for conversion (adjust for min price)
+00310620590,,25,75,2,Farxiga
+00310621090,,25,75,2,Farxiga
+00310621030,,25,75,2,Farxiga
+00310620530,,25,75,2,Farxiga
+51862025801,,20,90,2,2025-08-11 Nextstellis scan for reversal rate
+00008084181,,20,80,12,2025-08-11 Protonix scan for reversal rate
+00008084381,,20,80,12,2025-08-11 Protonix scan for reversal rate
+58604021430,30,20,80,4,2025-08-11 Addyi
+58604021430,180,20,80,4,2025-08-11 Addyi
+78206018901,,20,80,12,2025-08-11 Xaciato
